@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BuildCraft Constructions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="logo">BuildCraft</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#hero">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Services</a>
+      <a href="#why-choose">Why Choose Us</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <h1>Building Your Future, One Brick at a Time</h1>
+      <p>Expert construction services for residential and commercial projects.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Get a Quote</a>
+        <a href="#services" class="btn secondary">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section section">
+    <h2>About Us</h2>
+    <p>BuildCraft Constructions has been delivering quality construction solutions for over 15 years, completing 200+ projects and maintaining a 95% client satisfaction rate.</p>
+  </section>
+
+  <section id="services" class="services-section section">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="service-icon">🏠</div>
+        <h3>Residential Construction</h3>
+        <p>Custom homes tailored to your vision.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">🏢</div>
+        <h3>Commercial Construction</h3>
+        <p>Office spaces and retail buildings that perform.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">🔨</div>
+        <h3>Renovation & Remodeling</h3>
+        <p>Revitalize existing spaces with modern designs.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">📐</div>
+        <h3>Architecture & Planning</h3>
+        <p>Comprehensive design from concept to construction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-choose" class="why-choose-section section">
+    <h2>Why Choose Us</h2>
+    <div class="features-grid">
+      <div class="feature-item">
+        <h3>Quality Materials</h3>
+        <p>Only the best materials for lasting results.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Experienced Team</h3>
+        <p>Skilled professionals with years of expertise.</p>
+      </div>
+      <div class="feature-item">
+        <h3>On-time Delivery</h3>
+        <p>Projects finished on schedule, every time.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Transparent Pricing</h3>
+        <p>No hidden costs—clear, upfront estimates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section section">
+    <h2>Our Projects</h2>
+    <div class="projects-grid">
+      <div class="project-item">
+        <img src="https://source.unsplash.com/400x300/?construction,house" alt="Project 1">
+        <h3>Modern Family Home</h3>
+        <p>Completed in 2023 with eco-friendly materials.</p>
+      </div>
+      <div class="project-item">
+        <img src="https://source.unsplash.com/400x300/?construction,office" alt="Project 2">
+        <h3>Corporate Office Building</h3>
+        <p>A 5‑story commercial complex for tech firms.</p>
+      </div>
+      <div class="project-item">
+        <img src="https://source.unsplash.com/400x300/?renovation" alt="Project 3">
+        <h3>Renovated Hotel</h3>
+        <p>Restored heritage architecture with modern amenities.</p>
+      </div>
+      <div class="project-item">
+        <img src="https://source.unsplash.com/400x300/?construction,bridge" alt="Project 4">
+        <h3>Infrastructure Bridge</h3>
+        <p>Safe and durable bridge over a river.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section section">
+    <h2>Contact Us</h2>
+    <div class="contact-details">
+      <p>Phone: +1 (555) 123-4567</p>
+      <p>Email: info@buildcraft.com</p>
+      <p>Address: 123 Builder Ave, Construct City, ST 45678</p>
+    </div>
+    <form id="contactForm" novalidate>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      <div class="form-group full-width">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="formSuccess" class="success-message" hidden>Thank you! Your message has been sent.</p>
+    </form>
+  </section>
+
+  <footer class="footer-section">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>BuildCraft Constructions</h3>
+        <p>Building the future with integrity and excellence.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>+1 (555) 123-4567</p>
+        <p>info@buildcraft.com</p>
+        <div class="socials">
+          <a href="#">🏠</a>
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 BuildCraft Constructions. All rights reserved.</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+body{font-family:sans-serif;margin:0;padding:0;background:#f5f5f5}
+.container{max-width:600px;margin:auto;padding:20px;background:#fff;border-radius:5px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+form{display:flex;margin-bottom:10px}
+form input{flex:1;padding:10px;border:1px solid #ddd;border-radius:3px;margin-right:5px}
+form button{padding:10px 15px;border:none;background:#28a745;color:#fff;border-radius:3px}
+#search{width:100%;padding:10px;border:1px solid #ddd;border-radius:3px;margin-bottom:10px}
+.filters{display:flex;gap:5px;margin-bottom:10px}
+.filters button{padding:5px 10px;border:none;background:#e9ecef;border-radius:3px;cursor:pointer}
+.filters .active{background:#007bff;color:#fff}
+#task-list{list-style:none;padding:0}
+#task-list li{display:flex;align-items:center;padding:10px;border-bottom:1px solid #eee}
+#task-list li.completed span{text-decoration:line-through;color:#888}
+#task-list li button{margin-left:auto;background:none;border:none;color:#dc3545;cursor:pointer}
+@media(max-width:500px){.container{padding:10px}}

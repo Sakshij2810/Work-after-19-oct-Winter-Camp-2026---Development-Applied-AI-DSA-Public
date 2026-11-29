@@ -5,8 +5,9 @@
 5. ✅ stage: stream + tool calling + agent loop.   
 6. ✅ stage: stream + tool calling + agent loop + sub-agent
 7. ✅ stage: stream + tool calling + agent loop + 4 sub-agent hierarcy
-8. stage: stream + tool calling + agent loop + 4 sub-agent hierarcy + context compaction
-9. stage: stream + tool calling + agent loop + 4 sub-agent hierarcy + context compaction + context summarization
+8. ✅ stage: stream + tool calling + agent loop + 4 sub-agent hierarcy + Refactor and reuse runAgent()
+9. stage:  Context management and basic compaction: thresholds, safe pruning, preserving message groups
+10. stage:  LLM-based summarization integrated with compaction
 
 
 
@@ -34,3 +35,37 @@ Your architecture versus the documented pattern
 
 
 command to check lint errors: "bunx tsc --noEmit"
+
+
+
+
+
+
+
+Build a polished, responsive Personal Finance & Expense Tracker that helps users manage their income, expenses, budgets, and financial activity.
+
+I want a functional application, not just a UI prototype.
+
+The application should allow users to:
+- View an overview of their financial activity, including total income, expenses, and available balance.
+- Add, edit, and delete income and expense transactions.
+- Organize transactions using categories.
+- Search, filter, and sort transactions.
+- Set monthly budgets for different expense categories.
+- View spending trends and financial summaries through charts.
+- Persist data across page reloads using localStorage.
+- Export transaction history as CSV.
+
+The application should have a clean, modern dashboard with responsive layouts, intuitive navigation, useful empty states, and appropriate validation and error handling.
+
+Use a suitable technology stack based on the existing project. Avoid unnecessary dependencies.
+
+Work independently and make reasonable engineering decisions. Inspect the existing workspace before making changes, preserve unrelated existing functionality, and organize the implementation into maintainable files and components.
+
+Use sub-agents when independent tasks can be effectively delegated. Coordinate their work, integrate their implementations, and resolve any conflicts.
+
+Test the important functionality, inspect the final project structure, and fix issues you discover.
+
+Do not stop after creating the initial UI. Complete the functional application and verify the results before reporting completion.
+
+At the end, provide a concise summary of implemented features, files created or modified, tests performed, and any remaining limitations.

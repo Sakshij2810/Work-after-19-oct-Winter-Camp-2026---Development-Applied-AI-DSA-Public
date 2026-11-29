@@ -1,0 +1,47 @@
+Step 8 — Understand what happens during execution
+
+
+
+Imagine your conversation has these messages:
+
+
+SYSTEM PROMPT                       [PROTECTED]
+ORIGINAL USER TASK                  [PROTECTED]
+
+Group 1:
+  Assistant → Tool call
+  Tool → Result
+
+Group 2:
+  Assistant → Normal response
+
+Group 3:
+  Assistant → Tool call
+  Tool → Result
+
+Group 4:
+  Assistant → Tool call
+  Tool → Result
+
+Group 5:
+  Assistant → Normal response
+
+Group 6:
+  Assistant → Tool call
+  Tool → Result
+
+
+  Suppose the context exceeds 12,000 estimated tokens.
+
+Your compaction logic will:
+
+
+1. Preserve system prompt.
+2. Preserve original user task.
+3. Identify all interaction groups.
+4. Protect the latest four groups.
+5. Start removing older complete groups.
+6. Stop when estimated context reaches 8,000 tokens.
+7. Send the remaining messages to Groq.
+
+
