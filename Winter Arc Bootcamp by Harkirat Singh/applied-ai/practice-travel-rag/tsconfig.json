@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "strict": true, // 	Enables strict TypeScript checks
+    "noEmit": true, // Type-checks without generating JavaScript
+    "skipLibCheck": true,
+    "module": "NodeNext", //	Supports Node.js module resolution
+    "target": "ES2022", // Uses modern JavaScript features
+    "allowImportingTsExtensions": true, // Allows imports like ./retrieval.ts
+    "types": ["node"] //Includes Node.js type definitions
+  },
+  "include": ["*.ts", "tests/*.ts"]
+}

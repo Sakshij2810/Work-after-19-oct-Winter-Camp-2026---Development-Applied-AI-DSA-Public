@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "sku": "WB-450-BLK",
+      "title": "Insulated Steel Water Bottle",
+      "category": "drinkware",
+      "brand": "TrailSip",
+      "price": 19.99,
+      "currency": "USD",
+      "stock": 42,
+      "rating": 4.6,
+      "tags": ["insulated", "stainless-steel", "travel"]
+    },
+    {
+      "id": 102,
+      "sku": "KB-87-WHT",
+      "title": "Compact Mechanical Keyboard",
+      "category": "electronics",
+      "brand": "KeyForge",
+      "price": 74.5,
+      "currency": "USD",
+      "stock": 15,
+      "rating": 4.8,
+      "tags": ["wireless", "desk-setup", "tactile"]
+    },
+    {
+      "id": 103,
+      "sku": "NB-A5-DOT",
+      "title": "Dot-Grid Hardcover Notebook",
+      "category": "office",
+      "brand": "LeafNote",
+      "price": 12.0,
+      "currency": "USD",
+      "stock": 110,
+      "rating": 4.4,
+      "tags": ["stationery", "journaling", "a5"]
+    }
+  ]
+}

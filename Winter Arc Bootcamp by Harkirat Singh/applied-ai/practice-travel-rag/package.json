@@ -1,0 +1,29 @@
+{
+  "name": "practice-travel-rag",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "index": "node --import tsx indexing.ts",
+    "ask": "node --env-file-if-exists=.env --import tsx index.ts",
+    "start": "npm run index && npm run ask",
+    "local": "npm run index && npm run ask -- --local",
+    "test": "tsc && npm run index && node --import tsx tests/check.ts",
+    "metrics": "node --import tsx metrics.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^2.32.0",
+    "@huggingface/transformers": "^4.3.2",
+    "@lancedb/lancedb": "^0.37.1",
+    "@types/node": "^26.6.12",
+    "mammoth": "^1.13.1",
+    "pdf-parse": "^2.4.5",
+    "pdf-parser": "^1.0.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
