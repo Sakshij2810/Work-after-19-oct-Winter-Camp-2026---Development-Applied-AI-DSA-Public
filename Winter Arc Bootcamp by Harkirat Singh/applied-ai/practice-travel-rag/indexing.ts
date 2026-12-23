@@ -1,3 +1,5 @@
+// indexing.ts :  Document ingestion and indexing
+
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { getFileExtension } from "./helpers.ts";

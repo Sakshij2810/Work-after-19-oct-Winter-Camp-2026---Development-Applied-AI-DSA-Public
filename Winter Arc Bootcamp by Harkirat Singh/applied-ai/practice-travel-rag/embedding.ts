@@ -1,3 +1,5 @@
+// embedding.ts : Text-to-vector conversion
+
 import { pipeline } from "@huggingface/transformers";
 
 const model = await pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2", {

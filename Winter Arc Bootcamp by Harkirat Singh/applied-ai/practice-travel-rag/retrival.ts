@@ -1,3 +1,5 @@
+// retrival.ts : Vector search and document retrieval
+
 import * as lancedb from "@lancedb/lancedb";
 import { generateEmbedding } from "./embedding.ts";
 
@@ -43,6 +45,8 @@ export async function retrive(question: string, k: number) {
   }
 
   console.table(comparision);
+
+  // console.log("result..........", result); // array(result) of arrays(hits)
 
   return result[0]; // Use the cosine matches for the prompt.
 }
